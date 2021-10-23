@@ -2,15 +2,17 @@ The first thing I did after I got my feedback was patch up the roofs of my maps.
 
 **Changes**
 
-![](https://github.com/Tkesling07/Quake-Map-Foyer-/blob/11e4b293d820a58819510a5c3c68d7a798274b21/Photos/SS6.PNG)
+![](https://github.com/Tkesling07/Quake-Map-Foyer-/blob/bab2524b842968ef15c499b291ad928f7ec69876/Photos/SS6.PNG)
 
+I added a portal to the level for the chapel to have two exits to the room, I also put a rocket ammo pack on top of the placeholder statue for a reward for rocket jumping. 
 
+![](https://github.com/Tkesling07/Quake-Map-Foyer-/blob/bab2524b842968ef15c499b291ad928f7ec69876/Photos/SS7.PNG)
 
-![](https://github.com/Tkesling07/Quake-Map-Foyer-/blob/11e4b293d820a58819510a5c3c68d7a798274b21/Photos/SS7.PNG)
+I also added a throne to the Foyer to add some over and give the room a bit more depth. The throne is in an out cove offset from the main room. 
 
+![](https://github.com/Tkesling07/Quake-Map-Foyer-/blob/bab2524b842968ef15c499b291ad928f7ec69876/Photos/SS8.PNG)
 
-
-![](https://github.com/Tkesling07/Quake-Map-Foyer-/blob/11e4b293d820a58819510a5c3c68d7a798274b21/Photos/SS8.PNG)
+I added a fountain for a set piece as well as some designed cover, and I also moved the two inner pillars forward to give more room to run around without one side being heavily populated with objects.
 
 **Aesthetic Changes**
 
