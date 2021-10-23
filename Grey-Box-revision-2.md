@@ -2,7 +2,7 @@ The first thing I did after I got my feedback was patch up the roofs of my maps.
 
 **Examples**
 
-![](https://drive.google.com/uc?export=view&id=1kzlL5X_D7W7GQlCDpy_gtEISatOSuuQ1)
+
 
 1: This Pillar is mostly destroyed unlike the rest of the pillars in the Foyer room but that it on purpose not only for aesthetic reasons, but also for people who want to have an easier rocket jump pathway. If you cant get enough height to jump to the bridge from the ground, you can get a boost from the broken pillar when you land on it. 
 
