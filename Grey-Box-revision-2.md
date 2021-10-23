@@ -1,6 +1,16 @@
 The first thing I did after I got my feedback was patch up the roofs of my maps. I had them uncovered for ease of adding new brushes, but with most of the big pieces implemented, I was comfortable capping it off. I then started adding some basic furniture and cover. the rooms were pretty barren from the last playtesting session and I wanted to start setting up things like tables and chairs, as well as rocket jumping segments. I also added in the portal from my initial top down plan. All of that combines into all the interactive elements of the map, which leaves texture working next. 
 
+**Changes**
 
+![](https://github.com/Tkesling07/Quake-Map-Foyer-/blob/11e4b293d820a58819510a5c3c68d7a798274b21/Photos/SS6.PNG)
+
+
+
+![](https://github.com/Tkesling07/Quake-Map-Foyer-/blob/11e4b293d820a58819510a5c3c68d7a798274b21/Photos/SS7.PNG)
+
+
+
+![](https://github.com/Tkesling07/Quake-Map-Foyer-/blob/11e4b293d820a58819510a5c3c68d7a798274b21/Photos/SS8.PNG)
 
 **Aesthetic Changes**
 
