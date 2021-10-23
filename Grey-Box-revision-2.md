@@ -3,7 +3,7 @@ The first thing I did after I got my feedback was patch up the roofs of my maps.
 **Changes**
 
 **Before**
-![](https://github.com/Tkesling07/Quake-Map-Foyer-/blob/bab2524b842968ef15c499b291ad928f7ec69876/Photos/SS11.PNG)
+![](https://github.com/Tkesling07/Quake-Map-Foyer-/blob/ad734d71c12058d3e2a01b965e54ad38b27d007e/Photos/SS11.PNG)
 
 **After**
 ![](https://github.com/Tkesling07/Quake-Map-Foyer-/blob/bab2524b842968ef15c499b291ad928f7ec69876/Photos/SS6.PNG)
