@@ -10,6 +10,9 @@ This shot is in the chapel room in the map. The main room of the map where most 
 
 One of the goals for the texturing aspect of my level was to make sure the player always new where they were. When looking at first person shooters I really liked, I turned to TF2 for inspiration. In TF2, you always know if your on your side of the map or the enemies depending on if your side of the map is mainly red or mainly blue. Since the teams are color coded to the bases and map design, you always know whether or not your on the enemies side of the map or not. I used this method to texture all of the rooms one distinct color so even if your not looking in the direction of a landmark or item pickup, you can still tell which room is which. 
 
-![](https://github.com/Tkesling07/Quake-Map-Foyer-/blob/fc6782d75ee506e6b3a256584bd4c9bd6644de2f/Photos/TextureSS2.PNG)
+![](https://github.com/Tkesling07/Quake-Map-Foyer-/blob/16e97d39dabbc3e0c3cd8a28159bee4bb8b96762/Photos/TextureSS2.PNG)
 
+![](https://github.com/Tkesling07/Quake-Map-Foyer-/blob/771de3ab61f7ea6b77d25cfded8a835888b9651b/Photos/TextureSS3.PNG)
+
+The rooms all have a color theme in mind, so each notable thing inside each room will be associated with that color, so even when a player is running aimlessly, they can still identify items and pickups in each room based on its color. 
  
