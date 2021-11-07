@@ -7,3 +7,5 @@ This was my final playtesting session before the project was completed. The goal
 ![](https://github.com/Tkesling07/Quake-Map-Foyer/blob/cf8e2778be3ac0a3754e0431482fbcacf9cdc0b9/Photos/Playtest2_SS1.PNG)
 
 ![](https://github.com/Tkesling07/Quake-Map-Foyer/blob/cf8e2778be3ac0a3754e0431482fbcacf9cdc0b9/Photos/Playtest3_SS1.PNG)
+
+Overall Enjoyment of the map went up due to the new elements of the map. I added some more cover and scenic objects to deliver the theme more. The textures also went up a ton due to texture work being completed after only being done partly last week. This form did not have any questions with lower ranked answers than last weeks testing session. 
